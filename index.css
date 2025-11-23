@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* Updated Palette based on user request: Teal/Turquoise & Green */
+  /* #7FD3E0 (Turquoise) -> HSL 188 60% 69% */
+  /* #ABE6CF (Green) -> HSL 157 53% 79% */
+
+  --color-background: hsl(160 35% 97%); /* Subtle green tint */
+  --color-foreground: hsl(160 30% 18%); /* Dark green-teal for text */
+  
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(160 30% 18%);
+  
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(160 30% 18%);
+  
+  /* Primary is Turquoise #7FD3E0 - Darkened */
+  --color-primary: hsl(188 60% 50%); 
+  --color-primary-foreground: hsl(188 40% 98%);
+  
+  /* Secondary is Green #ABE6CF */
+  --color-secondary: hsl(157 53% 79%);
+  --color-secondary-foreground: hsl(157 40% 18%);
+  
+  --color-muted: hsl(160 25% 92%);
+  --color-muted-foreground: hsl(160 15% 45%);
+  
+  --color-accent: hsl(188 60% 75%); /* Light turquoise */
+  --color-accent-foreground: hsl(188 40% 15%);
+  
+  --color-destructive: hsl(0 84% 60%);
+  --color-destructive-foreground: hsl(0 0% 98%);
+  
+  --color-border: hsl(160 30% 83%);
+  --color-input: hsl(160 30% 83%);
+  --color-ring: hsl(188 60% 69%);
+  
+  --color-chart-1: hsl(188 60% 69%);
+  --color-chart-2: hsl(157 53% 79%);
+  --color-chart-3: hsl(160 65% 55%);
+  --color-chart-4: hsl(157 60% 45%);
+  --color-chart-5: hsl(188 55% 50%);
+  
+  --color-sidebar: hsl(160 35% 97%);
+  --color-sidebar-foreground: hsl(160 30% 18%);
+  --color-sidebar-primary: hsl(188 60% 50%);
+  --color-sidebar-primary-foreground: hsl(188 40% 98%);
+  --color-sidebar-accent: hsl(157 53% 79%);
+  --color-sidebar-accent-foreground: hsl(157 40% 18%);
+  --color-sidebar-border: hsl(160 30% 83%);
+  --color-sidebar-ring: hsl(188 60% 69%);
+
+  --font-tajawal: 'Tajawal', sans-serif;
+  --font-cairo: 'Cairo', sans-serif;
+  
+  --radius: 1rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-cairo antialiased bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-tajawal font-bold;
+  }
+}
